@@ -24,7 +24,7 @@ Tout le travail est dans le notebook [house_price_prediction.ipynb](house_price_
 2. Exploration et visualisation
 3. Découpage train / test stratifié
 4. Feature engineering : ratios par ménage et distances aux grandes villes
-5. Entraînement de plusieurs modèles (régression linéaire, Ridge, KNN, arbre de décision, Random Forest, Gradient Boosting)
+5. Entraînement de plusieurs modèles (régression linéaire, KNN, arbre de décision, Random Forest, Gradient Boosting)
 6. Évaluation en validation croisée (RMSE, MAE, R²) et optimisation du meilleur modèle
 7. Évaluation finale sur le jeu de test, analyse des erreurs et importance des variables
 8. Conclusion
